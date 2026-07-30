@@ -1,11 +1,11 @@
-1b32cc05df2f38ccf59a4f17c90e08d9 *DESCRIPTION
+ac70b30616cf0267698ac57a71a086a4 *DESCRIPTION
 001cb5aeb2b53280c24df2bf3b402bc4 *NAMESPACE
 a6a05616ddf1e29bd3e94452c3656f28 *R/elrt.R
-8308a32757c16b34d4ad2e42a61e7263 *R/large.eig.test.R
+40e2927aaadfca723e2cba82f212f10c *R/large.eig.test.R
 371ccadb1bd1042305398e81bca905bc *R/partial.isotropy.core.R
 46194abd92ac2b4e5d748e7bde062b14 *R/sep.exp.test.R
 e206afba76c68204d4e51a90f43705bf *R/utensils.R
-092bab3ddd2269198809aa649b824652 *README.md
+5d1fe8e8fe6c8599d094042fedb0b5df *README.md
 ef1d48f4bcd9371f04170647cb2f107e *man/dat2cov.Rd
 39b2a410b48e470afbe8b37e6004807a *man/elrt.alt.Rd
 9ece5430288972c0711160f9492c354e *man/elrt.null.Rd
